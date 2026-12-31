@@ -1,0 +1,9 @@
+{
+  "authorization_ref": "LAB-ROE-01",
+  "blockers": [],
+  "decision": "ready_for_human_review",
+  "mode": "synthetic-offline",
+  "notice": "Human authorization and live safety procedures are still required.",
+  "passed_checks": 5,
+  "required_checks": 5
+}
