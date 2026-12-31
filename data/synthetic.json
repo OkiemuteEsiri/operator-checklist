@@ -1,0 +1,43 @@
+{
+  "authorization": {
+    "ref": "LAB-ROE-01",
+    "valid_from": "2027-01-04T09:00:00Z",
+    "valid_until": "2027-01-04T11:00:00Z",
+    "allowed": [
+      "synthetic-exercise-a",
+      "synthetic-exercise-b"
+    ]
+  },
+  "requested": [
+    "synthetic-exercise-a"
+  ],
+  "evaluated_at": "2027-01-04T09:30:00Z",
+  "stop_active": false,
+  "checks": [
+    {
+      "id": "scope-reviewed",
+      "passed": true,
+      "evidence_id": "CHECK-1"
+    },
+    {
+      "id": "contact-confirmed",
+      "passed": true,
+      "evidence_id": "CHECK-2"
+    },
+    {
+      "id": "isolation-verified",
+      "passed": true,
+      "evidence_id": "CHECK-3"
+    },
+    {
+      "id": "logging-reviewed",
+      "passed": true,
+      "evidence_id": "CHECK-4"
+    },
+    {
+      "id": "rollback-reviewed",
+      "passed": true,
+      "evidence_id": "CHECK-5"
+    }
+  ]
+}
